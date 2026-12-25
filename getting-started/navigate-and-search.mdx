@@ -11,27 +11,27 @@ The sidebar moves you between work areas and sets the facility scope. The top ba
 
 ## Move around
 
-The sidebar is grouped into three sections:
+The sidebar has these sections:
 
-- **Inbox:** Dashboard, All grievances, My queue, Overdue, High Priority, and Resident Council. **Pending my approval** also appears here when a resolution is waiting for your sign-off.
-- **Insights:** Patterns and Analytics.
-- **Organization:** Team and Facilities.
-
-What appears depends on your role. Counts beside the queues respect your role and facility scope.
+- **Daily work:** Dashboard, Grievances, Incidents, and Resident Council, at the top. The counts beside Grievances and Incidents are the open records in your facility scope.
+- **Insights:** Patterns, Analytics, and Survey Binder.
+- **Organization:** Team, Facilities, and Settings.
 
 Use the top bar to:
 
 - Search grievances.
-- Open the **New grievance** composer from **Create**.
+- Select **Create** to start a **Grievance** or an **Incident**.
 - Open **Assistant** in a side panel.
 - Review notifications.
-- Manage your account from your avatar.
+- Open the account menu from your avatar.
 
-On phones and small tablets, the sidebar collapses into a menu. Open it to reach navigation, the facility switcher, **New grievance**, help, and your account.
+On a computer, the sidebar stays open. On phones and small tablets, open the menu to reach navigation, the facility switcher, **New grievance**, **New incident**, help, and your account.
+
+Use the back button at the top of a grievance, incident, or meeting to return to its list.
 
 ## Change facility scope
 
-The facility switcher sits at the top of the sidebar. It changes the scope for dashboard metrics, grievance lists, queue counts, search defaults, and contextual exports.
+The facility switcher sits at the top of the sidebar. It changes the scope for the dashboard, grievance and incident lists, sidebar counts, search defaults, and exports.
 
 Administrators can work across the organization or select one facility. Members see only facilities they can access. If a record seems missing, check facility scope before changing filters.
 
@@ -45,6 +45,21 @@ Open the top-bar search or press **Command+K** on macOS or **Ctrl+K** on Windows
 
 On wider screens, filter results by received date, facility, assignee, status, category, F-tag, attachments, intake source, Resident Council submission, employee involvement, third-party involvement, or anonymous reporter.
 
+The top bar searches grievances only. To find an incident, open **Incidents** and use the search box there.
+
+## Keyboard shortcuts
+
+Press `?` to see every shortcut. Common ones are:
+
+| Shortcut | Action |
+| --- | --- |
+| Command+K or Ctrl+K | Open search |
+| Command+I or Ctrl+I | Open or close Assistant |
+| Up and Down arrows | Move through search results |
+| Enter | Open the selected result |
+| Shift+Enter | Open the result in a new tab |
+| Esc | Close search |
+
 ## Search meetings
 
 Open **Resident Council** and select its search action to search meeting titles and notes. Use the meeting-page facility selector to narrow the results, then open a result on its full page.
@@ -53,7 +68,9 @@ Meeting search is separate from the top-bar grievance search.
 
 ## Account, notifications, and help
 
-Select your avatar to open **Account settings**, switch workspaces when you belong to more than one organization, or sign out. Account settings contains Profile, Security, Notifications, and Appearance.
+Select your avatar to open **Settings**, switch workspaces when you belong to more than one organization, or log out.
+
+**Settings** contains Profile, Security, Notifications, and Appearance for everyone. Administrators also see the [audit log](/settings/audit-log), [email log and metrics](/settings/email-history), [forms library](/incidents/forms-library), and [notification scripts](/incidents/notification-scripts).
 
 The notification bell shows recent activity, unread state, and links back to the related record. Use its action menu to mark all notifications read or open notification preferences.
 
@@ -61,7 +78,7 @@ The help menu is at the bottom of the sidebar. It offers **Contact support**, **
 
 <CardGroup cols={2}>
   <Card title="View and filter grievances" icon="list-filter" href="/grievance-log/view-and-filter">
-    Narrow the grievance log, assign in bulk, export CSV data, or prepare PDF reports.
+    Narrow the grievance log, assign in bulk, or export.
   </Card>
   <Card title="Assistant" icon="messages-square" href="/insights/assistant">
     Ask about the page you are on and review proposed changes.
@@ -74,6 +91,9 @@ The help menu is at the bottom of the sidebar. It offers **Contact support**, **
   </Card>
   <Card title="Meeting notes" icon="notebook-tabs" href="/meetings/manage-meetings">
     Create, search, edit, and lock facility meetings.
+  </Card>
+  <Card title="Incidents" icon="siren" href="/incidents/view-and-filter-incidents">
+    Find open and closed incidents and see what each one still needs.
   </Card>
   <Card title="Privacy and PHI" icon="shield" href="/reference/privacy-and-phi">
     Keep sensitive case information in approved systems.

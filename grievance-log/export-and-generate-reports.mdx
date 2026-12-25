@@ -1,35 +1,47 @@
 ---
 title: "Export grievance data and generate reports"
-description: "Download grievance data as CSV or generate full-detail PDF reports from the grievance list."
+description: "Download a printable grievance log, a spreadsheet, or full-detail PDF reports."
 ---
 
-CareResolve provides two download formats from the grievance list:
+CareResolve provides three formats:
 
-| Format | Output | Scope |
+| Format | Output | Available for |
 | --- | --- | --- |
-| **Spreadsheet (CSV)** | One row per grievance | Grievances matching the export filters, or selected grievances |
-| **Full report (PDF)** | Full detail, each grievance starting on a new page | One or more selected grievances |
+| **Grievance log (PDF)** | A printable log with one row per grievance | Filtered or selected grievances |
+| **Spreadsheet (CSV)** | One row per grievance, for Excel | Filtered or selected grievances |
+| **Full report (PDF)** | Full detail, each grievance on a new page | Selected grievances |
 
-Both respect your organization, role, and facility access. There is no separate Reports area or export history.
+All of them respect your organization, role, and facility access.
 
-## Export matching grievances as CSV
+For a ready-made log of a finished month, use the [Survey Binder](/insights/survey-binder).
 
-1. Open a grievance list and set the facility scope, search, filters, and sort order you need.
-2. Select **Export data** above the list.
-3. Review the number of matching grievances and the export filters.
-4. Select **Export data** to download the CSV.
+## Export from the grievance list
 
-The dialog starts with the current list context. You can adjust Facility, Date range, Completion, Status, Category, F-tag, Assignee, and Other filters before exporting. Scoped queues keep their queue scope.
+1. Set the filters you need on the list. The export starts with them.
+2. Select **Export data**.
+3. Choose **PDF** or **CSV / Excel**.
+4. Check the facility, the date filed, and whether to include open grievances, resolved grievances, or both.
+5. Use **Add filter** to narrow by category, F-tag, assignee, source, status, or other details.
+6. Select **Export PDF** or **Export CSV**. The dialog shows how many grievances match.
+
+<Frame caption="The dialog shows how many grievances the export will include.">
+  <img src="/images/export-grievances.webp" alt="Export grievances dialog with format, facility, date, and include options" />
+</Frame>
+
+The date starts at the last 90 days, and both open and resolved grievances are included unless you change that. A PDF log can hold up to 2,000 grievances.
+
+## What the grievance log shows
+
+Each row has the resident and room, when the grievance was filed and by whom, the grievance as entered, the date resolved, and the investigation, findings, and corrective action. Open grievances have blank lines to write on. Pages are landscape letter size and numbered.
 
 ## Export selected grievances
 
-1. Select one or more grievance rows with the checkboxes.
-2. Select **Export _N_** above the list.
-3. Choose **Spreadsheet (CSV)** or **Full report (PDF)**.
-4. For a PDF, choose whether to **Include attachments**.
-5. Select **Export**.
+1. Select grievances with the row checkboxes.
+2. Open **Actions** and select **Export selected**.
+3. Choose a format. For **Full report (PDF)**, choose whether to **Include attachments**.
+4. Select **Export**.
 
-Only the selected grievances are included. Selection can span pages, and the current list sort order is preserved. PDF reports are limited in how many grievances they can include at once; the dialog tells you when to select fewer.
+A full report can include up to 100 grievances at a time.
 
 ## Generate a report for one grievance
 

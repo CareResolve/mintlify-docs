@@ -1,6 +1,6 @@
 ---
 title: "SLA deadlines"
-description: "Understand due dates, overdue work, and facility-level grievance SLA settings."
+description: "Understand due dates, overdue work, and each facility's response time."
 ---
 
 Each grievance can have a due date used to track timeliness.
@@ -12,19 +12,19 @@ CareResolve uses the due date to calculate SLA progress and identify overdue wor
 | Step | What happens |
 | --- | --- |
 | Received time | CareResolve uses the grievance received time |
-| Due date | The selected facility's default SLA sets the due date window |
+| Due date | The facility's response time sets the due date |
 | Overdue | Open grievances past the due date appear as overdue |
 | Resolved | Resolved grievances no longer appear as overdue |
 
-## Facility default SLA
+## Facility response time
 
-New grievances use the selected facility's default grievance SLA length.
+New grievances use the facility's response time.
 
-Administrators can change this from **Facilities > [Facility] > Configuration > Grievance SLA**.
+Administrators set it under **Facilities > [Facility] > Details > Response time**. It is counted from the received time, and each facility can use a different one.
 
-The default is measured in hours from the received time.
+## Correct a due date
 
-Each facility can use a different default SLA.
+On an open grievance, select **Edit** on the **Dates** card to correct the date received or the due date. Enter a reason, which appears on the timeline. The due date follows the date received unless you set it yourself.
 
 ## Overdue
 
@@ -41,19 +41,17 @@ Resolved grievances are no longer overdue.
 
 SLA information can appear in:
 
-- Dashboard attention sections.
-- The Overdue sidebar queue.
+- The dashboard.
 - The grievance list **Due** column.
 - The grievance detail status and case metadata rail.
-- Analytics, including SLA breach metrics.
+- Analytics, as time to resolution.
 
 | Surface | How to use it |
 | --- | --- |
-| Dashboard | Spot due-soon and overdue work |
-| Overdue queue | Open the list of active past-due grievances |
+| Dashboard | See the overdue count and open the list |
 | Grievance list | Sort or scan by due date and SLA state |
 | Case metadata | Review the exact due date while working the case |
-| Analytics | Review timeliness trends over time |
+| Analytics | Review how long resolutions take |
 
 ## Reopened grievances
 

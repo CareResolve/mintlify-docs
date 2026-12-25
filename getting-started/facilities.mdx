@@ -3,7 +3,7 @@ title: "Manage facility operations"
 description: "Review provisioned facilities, configure operational settings, and share public intake links and QR assets."
 ---
 
-Facilities control where grievances are assigned, filtered, exported, reported, and reviewed.
+Facilities control where grievances and incidents are assigned, filtered, exported, reported, and reviewed.
 
 CareResolve provisions facilities and maintains their profile and activation status. In the product app, administrators configure day-to-day facility operations; members can review information for facilities they can access.
 
@@ -19,9 +19,9 @@ Only active facilities appear in this list. Contact your CareResolve account man
 
 Facilities are used throughout CareResolve for:
 
-- Grievance routing and visibility
+- Grievance and incident routing and visibility
 - Dashboard and analytics scope
-- CSV exports and PDF reports
+- Exports, PDF reports, and the Survey Binder
 - Public intake links and the concern line
 - Team access
 - Locations
@@ -29,37 +29,42 @@ Facilities are used throughout CareResolve for:
 
 ## Facility tabs
 
-Each facility has three tabs: **Details**, **Locations**, and **Configuration**.
+The header shows the city, state, bed count, and CMS provider number. CareResolve maintains these details. Below it are two tabs.
 
 | Tab | What it contains | Who can change it |
 | --- | --- | --- |
-| Details | Facility facts, resolution approvals, and public intake | Admins configure approvals; the facility profile is read-only |
+| Details | Resolution sign-off, response time, and public intake | Admins |
 | Locations | Units, rooms, and areas | Admins manage custom locations; PointClickCare locations are read-only |
-| Configuration | Default grievance SLA | Admins |
 
 Members can review these tabs for facilities they can access.
 
-### Details
+### Resolution sign-off
 
-The facility profile shows the city, state, bed count, and CMS provider number. These fields are read-only in the product app.
+Turn this on when signers must approve a resolution before it is final.
 
-Administrators can configure **Resolution approvals** on this tab:
+1. Turn on **Resolution sign-off**.
+2. Select **Add signer** and choose one or more people.
+3. Select **Save changes**.
 
-1. Turn on **Require resolution approvals**.
-2. Select one or more required signers.
-3. Save the setting.
-
-Only people with access to the facility can be selected. Organization admins are also eligible because they can access every facility. The signer list is captured when a resolution is submitted, so later setting changes apply to new requests.
+Only people with access to the facility can be signers. Administrators are eligible because they can access every facility. The signer list is captured when a resolution is submitted, so later changes apply to new requests.
 
 <Note>
-  Approvals cannot be enabled without at least one required signer. If approvals are off, the facility uses direct resolution.
+  Sign-off needs at least one signer. When it is off, staff resolve grievances directly.
 </Note>
-
-The **Public intake** panel shows the permanent intake URL, QR code, and download actions. Users with access to the facility can copy the URL or download a poster or QR PNG. When your organization has a concern line, its phone number appears in the same panel and on the downloadable poster.
 
 <Card title="Resolution approvals" icon="shield-check" href="/grievance-log/resolution-approvals">
   Review the approval workflow, including self-approval, admin bypass, requested changes, and reopening.
 </Card>
+
+### Response time
+
+**Response time** sets the due date for new grievances, counted from intake. Choose 24, 48, 72, or 120 hours, or **Custom** for any length from 1 to 720 hours, then select **Save changes**.
+
+A change affects new grievances only. See [Response time defaults](/settings/workspace-defaults).
+
+### Public intake
+
+**Public intake** shows the facility's permanent link and QR code, with **Copy link**, **Open**, **Poster**, and **QR image**. When your organization has a concern line, its phone number appears here and on the poster. See [Share public intake links](/public-intake/share-intake-links).
 
 ### Locations
 
@@ -75,12 +80,6 @@ Administrators can manage custom CareResolve locations:
 Review changes carefully when staff rely on these names for consistent intake.
 
 For a facility connected to PointClickCare, synced locations appear in the same list and are labeled **PointClickCare**. They are read-only in CareResolve; correct them in PointClickCare. Custom locations remain editable alongside them. See [PointClickCare](/integrations/pointclickcare).
-
-### Configuration
-
-The **Grievance SLA** controls the due-date window for new grievances at the facility. Administrators enter the value in hours.
-
-Changing the SLA affects new grievances only. Existing due dates and timeline history are not rewritten.
 
 ## If a facility is missing
 
