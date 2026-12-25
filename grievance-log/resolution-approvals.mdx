@@ -10,10 +10,9 @@ Resolution approvals add facility-level sign-off before a grievance becomes reso
 Administrators configure approvals per facility:
 
 1. Open **Facilities** and select the facility.
-2. Open **Details** and find **Resolution approvals**.
-3. Turn on **Require resolution approvals**.
-4. Select one or more users who can access the facility.
-5. Save.
+2. On **Details**, turn on **Resolution sign-off**.
+3. Select **Add signer** and choose one or more people who can access the facility.
+4. Select **Save changes**.
 
 CareResolve does not allow approvals without a signer. Organization administrators can be selected because they have organization-wide access.
 
@@ -29,7 +28,7 @@ Overdue status does not change who can submit, approve, cancel, or bypass a reso
 
 When approvals are enabled, the final action in the resolution dialog is **Submit for approval**.
 
-Select **Resolve grievance** on the open grievance to open the resolution dialog. Complete the investigation summary, findings, actions taken, and Outcome date. For a non-anonymous grievance, also record at least one **Initiator notified** field. Then submit and confirm. CareResolve snapshots the required signer list at that moment; later facility-setting changes affect only future requests.
+Select **Resolve grievance** on the open grievance to open the resolution dialog. Complete the investigation summary, findings, actions taken, and Outcome date. For a non-anonymous grievance, also record who was told under **Reported back**. Then submit and confirm. CareResolve snapshots the required signer list at that moment; later facility-setting changes affect only future requests.
 
 If submission is unavailable, confirm that every required resolution field is complete and that the facility still has at least one active required signer.
 
@@ -63,6 +62,6 @@ The person who submitted the request sees **Cancel approval and edit** instead a
 
 Reopening a resolved grievance preserves its history and original due date but clears approval state from the active workflow. If approvals are still enabled, the new resolution must be submitted again under the current facility settings.
 
-Required signers see cases awaiting their approval under **Pending my approval** in the sidebar and in **My queue**, even when they are not the assignee. The grievance itself shows a banner when its resolution is pending your approval. The grievance log also provides a **Pending Approval** filter.
+Signers are notified when a resolution needs them, and the daily summary email lists what is waiting. The grievance shows a banner when its resolution is pending your approval. To see every pending resolution in your scope, use the **Pending Approval** status filter on the grievance list.
 
 After finalization, an administrator or configured facility Resolution approver can correct a Resolution in place when its compliance review identifies gaps. **Update Resolution** preserves resolved status and completed approvals while recording the changes and rerunning the review.

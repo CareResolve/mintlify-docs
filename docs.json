@@ -66,6 +66,16 @@
         ]
       },
       {
+        "group": "Incidents",
+        "pages": [
+          "incidents/report-an-incident",
+          "incidents/view-and-filter-incidents",
+          "incidents/work-an-incident",
+          "incidents/notification-scripts",
+          "incidents/forms-library"
+        ]
+      },
+      {
         "group": "Resident Council",
         "pages": [
           "meetings/manage-meetings",
@@ -96,7 +106,8 @@
         "pages": [
           "insights/assistant",
           "insights/patterns",
-          "insights/analytics"
+          "insights/analytics",
+          "insights/survey-binder"
         ]
       },
       {
@@ -112,7 +123,9 @@
           "settings/notifications",
           "settings/team-access",
           "getting-started/facilities",
-          "settings/workspace-defaults"
+          "settings/workspace-defaults",
+          "settings/audit-log",
+          "settings/email-history"
         ]
       },
       {

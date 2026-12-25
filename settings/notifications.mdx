@@ -1,29 +1,36 @@
 ---
 title: "Notification preferences"
-description: "Choose new-grievance, assignment, overdue, and daily summary email preferences."
+description: "Choose which grievance, incident, and summary notifications you receive."
 ---
 
-Notification preferences control which new-grievance, assignment, overdue, and daily summary updates CareResolve sends to you by email. Grievance subscriptions and case participation continue to drive other in-app activity notifications.
+Notification preferences control which updates CareResolve sends you. Subscribing to a grievance is separate and continues to send you that grievance's activity.
 
-<Frame caption="Choose personal email preferences from Account settings > Notifications.">
-  <img src="/images/notification-settings.webp" alt="Notification preferences inside CareResolve Account settings" />
+<Frame caption="Changes save as soon as you make them.">
+  <img src="/images/notification-settings.webp" alt="Notification preferences on the CareResolve Settings page" />
 </Frame>
 
 ## Manage your preferences
 
-Select your avatar in the upper-right corner, choose **Account settings**, and open **Notifications**. You can also open the notification bell, use its three-dot action menu, and select **Manage notifications**.
+Open **Settings > Notifications**. You can also open the notification bell, use its three-dot menu, and select **Manage notifications**. Each change saves right away.
 
-Choose:
+### New grievances and incidents
 
-- **New grievances**: a table lists each facility you can access with two checkboxes. **New alert** notifies you when a grievance is created there. **Auto-follow** also subscribes you to future activity on those grievances. Use the checkboxes in the header to select or clear every facility.
-- **Assignment emails**: choose whether an assignment also sends email. The in-app assignment notification still appears when email is off.
-- **Overdue grievances**: receive email about overdue grievances in facilities you can access, even when you are not the assignee. After the first case-specific overdue alert, opted-in users receive at most one grouped **still overdue** reminder per organization every 24 hours while accessible cases remain overdue.
+The table lists each active facility you can access. Use the checkboxes in the header to change every facility at once.
 
-- **Daily summary email**: one email at 7 AM on weekdays listing what is overdue, due today, or waiting for your approval. Administrators and a facility's approvers see the whole building; everyone else sees their own work. It is skipped on days when nothing needs you.
+| Column | What it does |
+| --- | --- |
+| Grievances | Notifies you when a grievance is created there |
+| Auto-follow | Also subscribes you to later activity on those grievances |
+| Incidents | Notifies you in the app and by email when an incident is created there |
 
-Grouped reminders link to the grievance list with the Overdue filter applied. They identify the facility scope and also include the organization when the recipient belongs to multiple organizations.
+Incident emails contain only the number, type, and facility.
 
-Only active facilities in your access scope are available. **Save** and **Cancel** appear after you change a preference. **Cancel** restores the last saved choices.
+### Other emails
+
+- **Assignment emails:** an email when a grievance is assigned to you. The in-app notification appears either way. An incident assigned to you always sends an email.
+- **Overdue grievances:** an email when a grievance in your facilities becomes overdue, even if it is not yours. After that, you get at most one grouped reminder per organization every 24 hours while grievances remain overdue.
+- **Daily summary email:** at 7 AM on weekdays, a list of what is overdue, due today, or waiting for your approval, plus open incidents. Administrators and a facility's signers see the whole building's grievances, and administrators see every open incident. Everyone else sees their own work. It is skipped when nothing needs you.
+- **Survey Binder email:** on the 1st of each month at 7 AM, a note that last month's grievance and incident logs are ready. It is on by default for administrators and signers. See [Survey Binder](/insights/survey-binder).
 
 ## Manage a teammate's preferences
 
@@ -32,8 +39,7 @@ Administrators can manage notification preferences for another user:
 1. Open **Team**.
 2. Select the teammate.
 3. Open the **Notifications** tab.
-4. Choose facilities and email types, including the daily summary.
-5. Select **Save**.
+4. Choose facilities and emails. Each change saves right away.
 
 For a member, the facility choices are limited to that person's assigned facilities. An administrator can receive notifications for any active facility.
 
