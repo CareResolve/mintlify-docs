@@ -8,7 +8,7 @@ Analytics helps teams review grievance and incident trends for leadership, QAPI,
 Choose the **Grievances** or **Incidents** tab. Both use the same filters.
 
 <Frame caption="Grievance analytics for a fictional organization.">
-  <img src="/images/analytics-grievances.webp" alt="Analytics page with a summary of what stands out, headline numbers, and open grievances by age" />
+  <img src="/images/analytics-grievances.webp" alt="Analytics page with headline numbers, grievances received and resolved, and unresolved grievances over time" />
 </Frame>
 
 ## Filters
@@ -17,20 +17,16 @@ Analytics uses a rolling 30-day window by default. Change the date range or sele
 
 Facility choices always respect your role and access.
 
-## What stands out
-
-Each tab opens with up to four plain sentences about the numbers below, such as open grievances that are past due or a category that rose sharply. They come from fixed rules, not AI, and small changes are left out. The card is hidden when nothing qualifies.
-
 ## Grievance analytics
 
 | Widget | What it shows |
 | --- | --- |
 | Headline numbers | Received, high priority, resolved on time, and average days to resolve, each against the prior period |
 | Received and resolved | Intake and resolutions over the selected period |
-| Open right now | Open grievances by how long they have waited, with past due, due soon, unassigned, and no-case-notes counts |
+| Unresolved over time | How many grievances were open at the end of each day or week |
 | What they're about | Grievances by category, with the change from the prior period |
 | Concerns by shift | Category by day, evening, or night shift, for grievances with a shift recorded |
-| Facilities side by side | Intake, rate per 100 beds, open, past due, on time, and average days when at least two facilities are in scope |
+| Facilities side by side | Intake, rate per 100 beds, resolved, on time, and average days when at least two facilities are in scope |
 | F-tag heatmap | Facility-by-F-tag comparison when at least two facilities are in scope |
 | F-tags | Most frequent F-tags when exactly one facility is in scope |
 | Where residents live | Grievances by the resident's unit or hall when exactly one facility is in scope |
@@ -39,7 +35,7 @@ Each tab opens with up to four plain sentences about the numbers below, such as 
 | How they came in | Filed by staff, public form (QR code), and phone line, plus who used the public channels |
 | Top employees mentioned | Distinct grievances by involved employee, for administrators only |
 
-**Open right now** always shows the current backlog and ignores the date range. It still follows the facility filter.
+Analytics describes the period you select. For work that is open or overdue now, use the Dashboard and the grievance list.
 
 The rate per 100 beds uses the bed count saved on each facility.
 
@@ -47,12 +43,12 @@ The rate per 100 beds uses the bed count saved on each facility.
 
 | Widget | What it shows |
 | --- | --- |
-| Headline numbers | Incidents, state reportable, average days to close, and open right now |
+| Headline numbers | Incidents, state reportable, average days to close, and not witnessed |
 | Incidents over time | Incidents over the selected period, by when they happened |
 | Follow-up recorded | Share of incidents with each step recorded, such as assessment, notifications, and investigation |
 | When they happen | Weekday and time of day, in each facility's own time zone |
 | Types | Falls, skin injuries, medication errors, and other types, with the change from the prior period |
-| Where they happen | Most common locations, and how many incidents were not witnessed |
+| Where they happen | Most common locations, with bigger tiles for more incidents |
 | State reporting | Reportable, not reportable, and undecided incidents |
 | Facilities | Volume comparison when at least two facilities are in scope |
 
