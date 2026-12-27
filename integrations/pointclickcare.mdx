@@ -17,7 +17,7 @@ An activation does not automatically link every facility. Each mapping is review
 
 ## Select a resident during intake
 
-In the **New grievance** composer, choose the facility, then use **PointClickCare resident** to search the synced directory by name, room, or unit. Selecting a resident fills their name and shows their unit and room.
+In the **New grievance** composer, choose the facility, then use **PointClickCare resident** to search the synced directory by name, room, or unit. Selecting a resident fills their name and shows their date of birth, unit, and room so you can confirm the right person. Select **Change** to pick someone else.
 
 If the resident is missing, select **Resident not listed** and enter the known details manually. Switching to manual entry clears the selected resident, so review the details before saving. Resident details can also be left blank when the concern does not identify a resident.
 
@@ -27,7 +27,7 @@ In the grievance list, a small PointClickCare marker beside the resident's name 
 
 ## Review the resident record
 
-On a linked grievance, the **Resident** card in the right rail is labeled **PointClickCare** and shows the resident's unit, room, age, diet, and responsible party. Select **Open resident record** to see more. The header shows the resident's name, unit, room, and bed, with their age and date of birth.
+On a linked grievance, the **Resident** card in the right rail is labeled **PointClickCare** and shows the resident's unit, room, age, allergies, diet, and who to inform, with a phone number to call. Select **Open resident record** to see more. The header shows the resident's location, age, date of birth, and admission date.
 
 <Frame caption="The resident record opens over the grievance and is read-only.">
   <img src="/images/pointclickcare-resident.webp" alt="PointClickCare resident record opened from a grievance" />
@@ -37,14 +37,18 @@ Sections appear only when there is something to show.
 
 | Section | Information shown when available |
 | --- | --- |
-| Overview | Primary diagnosis, diet, allergies, who to inform, and counts of medications, care plans, and conditions |
-| Allergies | Active allergies with reaction, severity, and onset date |
-| Care plans | Focus areas, goals, and interventions |
+| Overview | Allergies, who to inform, diet, conditions, medications, care plans, and the latest assessments |
+| Allergies | Active allergies with reaction, severity, and onset date, most severe first |
+| Care plans | Focus areas, goals, and interventions, with a label when the goal date has passed |
 | Diet & nutrition | Nutrition orders with texture and fluid consistency, and nutritional supplements |
 | Medications | Active medications with strength, start date, and directions |
 | Conditions | Active conditions and onset dates |
-| Assessments | Recent assessments, shown 10 at a time with **Show more** |
+| Assessments | Recent assessments, shown 10 at a time with **Show more**. A score also shows the previous score of the same assessment |
 | Contacts | Resident contacts and their relationships |
+
+If PointClickCare did not return a section, the record names it at the top.
+
+Clinical details are shown only while the resident is current in PointClickCare. For a discharged resident, the record shows their location, age, and stay dates.
 
 A missing section does not prove that a resident has no records of that kind. The facility's data and the access granted in PointClickCare determine what can be shown. Contacts are the resident's contacts, not a facility staff directory.
 
@@ -64,11 +68,11 @@ Clinical dates use the PointClickCare facility's time zone, which the record nam
 
 ## Link a public submission
 
-On an unlocked public grievance, the Resident card may suggest a PointClickCare match using the submitted name and location. Review the full name, unit, and room before selecting **Link resident**. Suggestions can accommodate some spelling differences, but nothing is linked automatically.
+On an unlocked public grievance, the Resident card may suggest a PointClickCare match using the submitted name and location. Review the full name, date of birth, unit, and room before selecting **Link resident**. Suggestions can accommodate some spelling differences, but nothing is linked automatically.
 
 The linked card shows the resident's synced identity and opens their record. The original public intake record remains unchanged, including the name and location the submitter entered.
 
-To undo the link, open the resident record, open its three-dot menu, and select **Remove PointClickCare link**. This removes the association, not the grievance or the PointClickCare record. For an internal grievance, change the selection or use **Resident not listed** in its unlocked intake record instead.
+To undo the link, open the three-dot menu on the **Resident** card and select **Remove PointClickCare link**. This removes the association, not the grievance or the PointClickCare record. For an internal grievance, change the selection or use **Resident not listed** in its unlocked intake record instead.
 
 ## AI analysis and history
 
