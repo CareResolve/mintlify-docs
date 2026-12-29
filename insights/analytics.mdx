@@ -8,7 +8,7 @@ Analytics helps teams review grievance and incident trends for leadership, QAPI,
 Choose the **Grievances** or **Incidents** tab. Both use the same filters.
 
 <Frame caption="Grievance analytics for a fictional organization.">
-  <img src="/images/analytics-grievances.webp" alt="Analytics page with headline numbers, grievances received and resolved, and unresolved grievances over time" />
+  <img src="/images/analytics-grievances.webp" alt="Analytics page with headline numbers, grievances received and resolved, and how soon they were reported" />
 </Frame>
 
 ## Filters
@@ -23,9 +23,13 @@ Facility choices always respect your role and access.
 | --- | --- |
 | Headline numbers | Received, high priority, resolved on time, and average days to resolve, each against the prior period |
 | Received and resolved | Intake and resolutions over the selected period |
-| Unresolved over time | How many grievances were open at the end of each day or week |
+| How soon they were reported | Days from when it happened to when the facility received it, for grievances with that date recorded |
+| Time of day received | The hour grievances arrived, split between staff and the phone line, public form, or survey |
+| Day of the week received | Grievances received on each weekday |
 | What they're about | Grievances by category, with the change from the prior period |
+| Concerns over time | A small chart for each of the most common categories, by day, week, or month depending on the range |
 | Concerns by shift | Category by day, evening, or night shift, for grievances with a shift recorded |
+| Days to resolve by concern | Average days to resolve each category, for grievances resolved in the period |
 | Facilities side by side | Intake, rate per 100 beds, resolved, on time, and average days when at least two facilities are in scope |
 | F-tag heatmap | Facility-by-F-tag comparison when at least two facilities are in scope |
 | F-tags | Most frequent F-tags when exactly one facility is in scope |
@@ -33,7 +37,10 @@ Facility choices always respect your role and access.
 | Time to resolution | Days from received to resolved, including a 30-plus-day bucket and average |
 | Resolution quality | Aligned, Minor gaps, and Significant gaps AI review results for grievances resolved in the selected period |
 | How they came in | Filed by staff, public form (QR code), and phone line, plus who used the public channels |
+| Residents with repeat grievances | How many residents had one, two, or more grievances, and their share of the total, without names |
 | Top employees mentioned | Distinct grievances by involved employee, for administrators only |
+
+Time of day is when the grievance was received, not when the concern happened. A grievance entered with an earlier received date has no time, so that chart leaves it out. Use **Concerns by shift** for when concerns happen.
 
 Analytics describes the period you select. For work that is open or overdue now, use the Dashboard and the grievance list.
 
@@ -48,6 +55,8 @@ The rate per 100 beds uses the bed count saved on each facility.
 | Follow-up recorded | Share of incidents with each step recorded, such as assessment, notifications, and investigation |
 | When they happen | Weekday and time of day, in each facility's own time zone |
 | Types | Falls, skin injuries, medication errors, and other types, with the change from the prior period |
+| How quickly people were told | Median time from the incident to notifying the physician, family, Director of Nursing, and administrator |
+| Residents with repeat incidents | How many residents had one, two, or more incidents, and their share of the total, without names |
 | Where they happen | Most common locations, with bigger tiles for more incidents |
 | State reporting | Reportable, not reportable, and undecided incidents |
 | Facilities | Volume comparison when at least two facilities are in scope |
