@@ -84,6 +84,15 @@
         ]
       },
       {
+        "group": "Resident Surveys",
+        "pages": [
+          "resident-surveys/set-up-surveys",
+          "resident-surveys/collect-answers",
+          "resident-surveys/review-concerns",
+          "resident-surveys/survey-results"
+        ]
+      },
+      {
         "group": "Triage and labels",
         "pages": [
           "triage-and-labels/ai-intake-analysis",
